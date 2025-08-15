@@ -1,0 +1,70 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: gray;
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.loss {
+    display: flex;
+    gap: 0.5cm;
+    text-align: center;
+    color: white;
+}
+
+.loss h1,
+.loss h3 {
+    margin: 0;
+}
+
+ul {
+    display: flex;
+    gap: 0.5cm;
+}
+
+ul li {
+    list-style: none;
+}
+
+li a {
+    text-decoration: none;
+}
+
+.land {
+    background-color: whitesmoke;
+    align-items: center;
+    text-align: center;
+    font-size: 130px;
+    font-weight: 100;
+}
+
+section {
+    background-color: green;
+    text-align: center;
+    font-size: 40px;
+    font-weight: 500;
+    padding: 90px;
+}
+
+ul {
+    display: flex;
+    gap: 0.5cm;
+    margin: 10px;
+}
+img {
+    width: 100%;
+}
+.w {
+    background-color: bisque;
+}

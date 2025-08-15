@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter",sans-serif;
+    overflow-x: hidden;
+}
+
+nav {
+    background-color: gray;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+
+.loss {
+    display: flex;
+    gap: 0.5cm;
+    text-align: center;
+    color: white;
+    align-items: center;
+}
+
+.loss h1,
+.loss h3 {
+    margin: 0;
+}
+
+ul {
+    display: flex;
+    gap: 0.5cm;
+}
+
+ul {
+    display: flex;
+    gap: 0.5cm;
+    margin: 10px;
+}
+
+ul li {
+    list-style: none;
+}
+
+li a {
+    text-decoration: none;
+}
+.man{
+    background-color: blue;
+    padding: 200px;
+}
+.boy {
+    background-color: blueviolet;
+    padding: 200px;
+}
+
+
+.head {
+    color: aqua;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width:100% ;
+    margin:50px ;
+    gap:20px ;
+}
+.tio {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width:100% ;
+    margin:50px ;
+    gap:20px ;
+}
+.kun{
+    background-color: hotpink;
+    padding: 200px;
+}
+.dun {
+    background-color: firebrick;
+    padding: 200px;
+}
+
+
+.red {
+    align-items: center;
+    text-align: center;
+    border-color: white;
+    font-size: 100px;
+    font-weight: 100;
+}
+
+section {
+    background-color: brown;
+    color: white;
+    align-items: center;
+    text-align: center;
+    font-size: 40px;
+    font-weight: 100;
+    padding: 90px;
+}
+
+.dan {
+    background-color: black;
+    padding-left: 200px;
+    padding-bottom: 200px;
+    padding-top: 200px;
+    padding-right: 200px;
+}
+
+.dac {
+    background-color: aqua;
+    padding-left: 200px;
+    padding-bottom: 200px;
+    padding-top: 200px;
+    padding-right: 200px;
+}
+
+.wes {
+    background-color: blueviolet;
+    padding-left: 200px;
+    padding-bottom: 200px;
+    padding-top: 200px;
+    padding-right: 200px;
+}
+
+.saw {
+    background-color: chartreuse;
+    padding-left: 200px;
+    padding-bottom: 200px;
+    padding-top: 200px;
+    padding-right: 200px;
+}
+
+.sad {
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    border-radius: 50px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
+}
+
+/* Responsiveness */
+@media(max-width:360px) {
+    .navbar{
+        flex-direction: column;
+        gap: 20px;
+    }
+    .loss{
+        flex-direction: column;
+    }
+    .red{
+        padding: 20px;
+    }
+
+    ul {
+        flex-direction: column;
+    }
+}
